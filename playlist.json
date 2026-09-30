@@ -8,10 +8,10 @@
     {
       "category_name": "Adventure",
       "name": "Discovery",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/discovery_sd/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/discovery_sd/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -21,10 +21,10 @@
     {
       "category_name": "Movies",
       "name": "Sony PIX HD",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sonypix_hd/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/sonypix_hd/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -34,10 +34,10 @@
     {
       "category_name": "Movies",
       "name": "Sony MAX 2",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sonymax_2/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/sonymax_2/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -47,10 +47,10 @@
     {
       "category_name": "Family",
       "name": "Sony Entertainment Television",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_entertainment/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/sony_entertainment/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -60,10 +60,10 @@
     {
       "category_name": "Movies",
       "name": "Sony MAX HD",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_max_hd/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/sony_max_hd/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -73,10 +73,10 @@
     {
       "category_name": "Sports",
       "name": "PSL Highlights",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/psl_highlights/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/psl_highlights/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -86,10 +86,10 @@
     {
       "category_name": "Sports",
       "name": "Toffee sports",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sports_highlights/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/sports_highlights/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -99,10 +99,10 @@
     {
       "category_name": "Family",
       "name": "Sony BBC Earth HD",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sonybbc_earth_hd/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/sonybbc_earth_hd/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -112,10 +112,10 @@
     {
       "category_name": "Family",
       "name": "Sony SAB HD",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sonysab_hd/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/sonysab_hd/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -125,10 +125,10 @@
     {
       "category_name": "Drama",
       "name": "Toffee Dramas",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/toffee_drama/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/toffee_drama/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -138,10 +138,10 @@
     {
       "category_name": "Movies",
       "name": "Toffee Movies",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/toffee_movie/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/toffee_movie/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -151,10 +151,10 @@
     {
       "category_name": "Sports",
       "name": "Sony Ten Sports 5 HD ",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -164,10 +164,10 @@
     {
       "category_name": "Sports",
       "name": "Sony Ten Cricket",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/ten_cricket/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/ten_cricket/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -177,10 +177,10 @@
     {
       "category_name": "Movies",
       "name": "Zee Action",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/zee_action/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/zee_action/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -190,10 +190,10 @@
     {
       "category_name": "Drama",
       "name": "Zee Anmol",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/zee_anmol/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/zee_anmol/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -203,10 +203,10 @@
     {
       "category_name": "Movies",
       "name": "Zee Bangla Cinema",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/zee_bangla_cinema/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/zee_bangla_cinema/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -216,10 +216,10 @@
     {
       "category_name": "Movies",
       "name": "Zee Cafe",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/zee_cafe_hd/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/zee_cafe_hd/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -229,10 +229,10 @@
     {
       "category_name": "Movies",
       "name": "Zee Bollywood",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/zee_bollywood/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/zee_bollywood/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -242,10 +242,10 @@
     {
       "category_name": "Comedy",
       "name": "Zing",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/zing_sd/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/zing_sd/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -255,10 +255,10 @@
     {
       "category_name": "Sports",
       "name": "ICC Test Championship Highlights",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/icc_wtc_final/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/icc_wtc_final/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -268,10 +268,10 @@
     {
       "category_name": "Movies",
       "name": "Zee Cinema HD",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/zee_cinema_hd/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/zee_cinema_hd/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -281,10 +281,10 @@
     {
       "category_name": "Movies",
       "name": "& Pictures HD",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/andpicture_hd/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/andpicture_hd/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -294,10 +294,10 @@
     {
       "category_name": "Movies",
       "name": "Sony MAX",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_max/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/sony_max/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -307,10 +307,10 @@
     {
       "category_name": "Drama",
       "name": "Sony Aath",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sonyaath/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/sonyaath/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -320,10 +320,10 @@
     {
       "category_name": "Drama",
       "name": "&TV HD",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/and_tv_hd/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/and_tv_hd/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -333,10 +333,10 @@
     {
       "category_name": "Drama",
       "name": "Zee TV HD",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/zee_tv_hd/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/zee_tv_hd/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -346,10 +346,10 @@
     {
       "category_name": "Sports",
       "name": "Sony Ten Sports 1 HD",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -359,10 +359,10 @@
     {
       "category_name": "Family",
       "name": "Sony YAY",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sonyyay/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/sonyyay/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -372,10 +372,10 @@
     {
       "category_name": "Drama",
       "name": "Zee Bangla",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/zee_bangla/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/zee_bangla/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -385,10 +385,10 @@
     {
       "category_name": "Sports",
       "name": "Sony Ten Sports 2 HD",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_2_hd/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_2_hd/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -398,10 +398,10 @@
     {
       "category_name": "Family",
       "name": "Sony Entertainment Television HD",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sonyentertainmnt_hd/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/sonyentertainmnt_hd/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -411,10 +411,10 @@
     {
       "category_name": "Sports",
       "name": "Sony Ten Sports 3 HD ",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_3_hd/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_3_hd/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -424,10 +424,10 @@
     {
       "category_name": "Sports",
       "name": "Eurosport HD",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/euro_sports_hd/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/euro_sports_hd/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -437,10 +437,10 @@
     {
       "category_name": "Movie",
       "name": "B4U Movies APAC",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/b4u_movies/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/b4u_movies/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -450,10 +450,10 @@
     {
       "category_name": "Entertainment",
       "name": "HUM",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/hum_tv/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/hum_tv/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -463,10 +463,10 @@
     {
       "category_name": "Entertainment",
       "name": "HUM Masala",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/hum_masala/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/hum_masala/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -476,10 +476,10 @@
     {
       "category_name": "Entertainment",
       "name": "HUM Sitaray",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/hum_sitaray/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/hum_sitaray/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -489,10 +489,10 @@
     {
       "category_name": "Entertainment",
       "name": "B4U Music",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/b4u_music/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/b4u_music/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -502,10 +502,10 @@
     {
       "category_name": "Infotainment",
       "name": "TLC HD",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/tlc_hd/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/tlc_hd/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -515,10 +515,10 @@
     {
       "category_name": "Infotainment",
       "name": "TLC",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/tlc_sd/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/tlc_sd/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -528,10 +528,10 @@
     {
       "category_name": "Infotainment",
       "name": "Animal Planet",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/animal_planet_sd/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/animal_planet_sd/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -541,10 +541,10 @@
     {
       "category_name": "Infotainment",
       "name": "Animal Planet HD",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/animal_planet_hd/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/animal_planet_hd/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -554,10 +554,10 @@
     {
       "category_name": "Infotainment",
       "name": "Discovery HD",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/discovery_hd/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/discovery_hd/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -567,10 +567,10 @@
     {
       "category_name": "Infotainment",
       "name": "CNN",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/cnn/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/cnn/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -580,10 +580,10 @@
     {
       "category_name": "Infotainment",
       "name": "Discovery Science",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/discovery_science/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/discovery_science/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -593,10 +593,10 @@
     {
       "category_name": "Infotainment",
       "name": "Discovery Turbo",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/discovery_turbo/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/discovery_turbo/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -606,10 +606,10 @@
     {
       "category_name": "Infotainment",
       "name": "Investigation Discovery HD",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/discovary_investigation_hd/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/discovary_investigation_hd/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -619,10 +619,10 @@
     {
       "category_name": "Kids",
       "name": "Cartoon Network HD +",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/cartoon_network_hd/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/cartoon_network_hd/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -632,10 +632,10 @@
     {
       "category_name": "Kids",
       "name": "Cartoon Network",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/cartoon_network_sd/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/cartoon_network_sd/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -645,10 +645,10 @@
     {
       "category_name": "Kids",
       "name": "POGO",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/pogo_sd/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/pogo_sd/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
@@ -658,10 +658,10 @@
     {
       "category_name": "Kids",
       "name": "Discovery Kids",
-      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/discovery_kids/playlist.m3u8",
+      "link": " https://prod-linear-media.toffeelive.com/cdn/live/discovery_kids/playlist.m3u8",
       "headers": {
-        "Host": "bldcmprod-cdn.toffeelive.com",
-        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AZR2wJrS86hYGzoW2bF84--gqbH5YV5QzAt0VvzNleFmGcDi5JZsuXVqVKJJmoxrwB0JTWlqCp3poUVla0eMsSzKS_AG&nocache=1790405242049",
+        "Host": "prod-linear-media.toffeelive.com",
+        "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiM2I4YWMyNTgtZTRjOC00ODg2LTg4ZjktNWUyNjk3MjYyNzA4In0~Signature=AdhB2Lf01U01VnebX3O6cQ7OPwKNXaDKHL4wZx2dYIPxXn8urVWpVGx0ZI9Bw9OYmjLUpp7qFo7BYbF8pKkAFM0wMN4J",
         "user-agent": "Toffee BD Tech Expert (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
         "client-api-header": "null",
         "accept-encoding": "gzip"
